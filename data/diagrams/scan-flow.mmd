@@ -1,0 +1,25 @@
+sequenceDiagram
+    autonumber
+    actor User as Scientist / UI (Atlas)
+    participant API as Blueapi
+    participant NT as Numtracker
+    participant RE as Bluesky RunEngine
+    participant Dev as Ophyd async devices (Dodal)
+    participant EPICS as EPICS IOCs
+    participant Bus as Message bus
+    participant NW as Nexus writer
+    participant FS as Visit storage
+
+    User->>API: Start plan (REST)
+    API->>NT: Request scan number & data path
+    NT-->>API: Scan number, directory
+    API->>RE: Run plan
+    loop each point
+        RE->>Dev: Move / trigger / read
+        Dev->>EPICS: Put / get PVs
+        EPICS-->>Dev: Values
+        RE-->>Bus: Event documents
+    end
+    Bus-->>NW: Documents
+    NW->>FS: Write NeXus file
+    API-->>User: Progress & completion

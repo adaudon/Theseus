@@ -1,0 +1,11 @@
+id: i03
+name: I03
+title: Macromolecular crystallography
+group: MX
+summary: High-throughput MX beamline; runs automated (unattended) data collection.
+pv_prefix: BL03I
+status: Operational
+uses: [hyperion, village-bluesky, blueapi, dodal, ophyd-async, gda, epics-iocs, pandablocks, ispyb, zocalo, visit-storage]
+links:
+  website: https://www.diamond.ac.uk/Instruments/Mx/I03.html
+placeholder: true

@@ -1,0 +1,16 @@
+id: numtracker
+name: Numtracker
+domain: daq
+kind: Service (GraphQL)
+summary: Hands out scan numbers and works out where each scan's data files should go.
+owners: [daq-core]
+public: true
+links:
+  repo: https://github.com/DiamondLightSource/numtracker
+connects_to:
+  - id: visit-storage
+    how: allocates paths in
+    direction: out
+provides: [writers]
+tier: detail   # hidden in the simple view
+placeholder: true

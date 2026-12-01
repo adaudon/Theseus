@@ -1,0 +1,135 @@
+id: atlas
+name: Atlas
+domain: daq
+kind: Web UIs (monorepo)
+summary: Monorepo of web user interfaces for beamlines and techniques – replacing the GDA client.
+description: |
+  Atlas is a single repository holding Diamond's new beamline and technique web UIs, plus the shared code they use. The apps inside it are listed under "Contains" – switch the graph to Detailed to see them.
+
+  It's being rolled out beamline by beamline, and is eventually meant to be the UI for every beamline.
+owners: [ui-ux, stream-aligned]
+contacts:
+  - name: Douglas Winter
+    email: douglas.winter@diamond.ac.uk
+    role: Lead developer
+audiences: [visiting-users, beamline-scientists]
+scope:
+  level: facility
+  note: Rolling out – eventually all beamlines
+links: {}
+connects_to:
+  - id: blueapi
+    how: starts scans, gets status
+    direction: both
+  - id: rabbitmq
+    how: live scan events (STOMP websocket)
+  - id: pvws
+    how: live PV values (websocket)
+    direction: both
+  - id: keycloak
+    how: login
+    direction: both
+  - id: glazed
+    how: data to plot
+  - id: sci-react-ui
+    how: built with
+  - id: cs-web-lib
+    how: built with
+  - id: kubernetes
+    how: runs on
+provides: [technique-uis, beamline-uis, plotting]
+stack:
+  - group: Core
+    items:
+      - name: React
+        what: Library for building the UI out of reusable components.
+        url: https://react.dev
+      - name: TypeScript
+        what: JavaScript with types, so mistakes are caught before running.
+        url: https://www.typescriptlang.org
+  - group: Styling
+    what: How things look, and keeping that consistent
+    items:
+      - name: SciReactUI
+        system: sci-react-ui
+        what: Diamond's shared components and theme.
+      - name: MUI
+        what: Ready-made React components (buttons, tables, dialogs…) that can be themed.
+        url: https://mui.com
+      - name: Storybook
+        what: A workshop for viewing and trying out components on their own, outside the app.
+        url: https://storybook.js.org
+  - group: Live data
+    what: How the UI gets updates without refreshing
+    items:
+      - name: PV websockets
+        system: pvws
+        what: Live EPICS values streamed to the browser.
+        children:
+          - name: cs-web-lib
+            system: cs-web-lib
+            what: React widgets that subscribe to PVs.
+          - name: EPICS
+            system: epics-iocs
+            what: Where the PVs actually come from.
+          - name: Passive & active channels
+            what: Channels that only listen for updates vs. ones that can also change values.
+      - name: STOMP websockets
+        what: Simple messaging protocol over websockets, used to subscribe to message queues from the browser.
+        children:
+          - name: RabbitMQ
+            system: rabbitmq
+            what: The broker the scan and status messages come from.
+      - name: Blueapi
+        system: blueapi
+        what: REST API for starting and stopping scans.
+  - group: Testing
+    items:
+      - name: Vitest
+        what: Runs the automated tests.
+        url: https://vitest.dev
+        children:
+          - name: React Testing Library
+            what: Tests components the way a user would use them (click this, expect that).
+            url: https://testing-library.com/docs/react-testing-library/intro
+            children:
+              - name: Mock requests
+                what: Fake API/websocket responses so tests don't need real services running.
+  - group: Code quality
+    what: Keeping code consistent and catching problems early
+    items:
+      - name: ESLint
+        what: Flags likely bugs and bad patterns.
+        url: https://eslint.org
+      - name: Prettier
+        what: Auto-formats code so nobody argues about style.
+        url: https://prettier.io
+      - name: Husky
+        what: Runs checks (lint, format) automatically before each commit.
+        url: https://typicode.github.io/husky
+        runs: [ESLint, Prettier]
+      - name: VS Code extensions
+        what: ESLint and Prettier running live in the editor.
+        runs: [ESLint, Prettier]
+  - group: Dev environment & CI
+    items:
+      - name: Devcontainer
+        what: A ready-made container with all the tools, so setup is one click.
+        url: https://containers.dev
+        includes: [VS Code extensions]
+      - name: GitHub Actions
+        what: Runs the tests and checks on every push and pull request.
+        url: https://docs.github.com/actions
+        runs: [ESLint, Prettier, Vitest]
+  - group: Login & deployment
+    items:
+      - name: Keycloak
+        system: keycloak
+        what: Single sign-on – users log in with their Diamond account.
+      - name: Kubernetes
+        system: kubernetes
+        what: Where the apps run.
+      - name: GitLab
+        system: gitlab
+        what: Internal Git hosting.
+placeholder: true

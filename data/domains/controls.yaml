@@ -1,0 +1,4 @@
+id: controls
+name: Controls
+summary: EPICS and the hardware-facing layer – IOCs, motion, detectors' control interfaces and the tools around them.
+connects_to: []

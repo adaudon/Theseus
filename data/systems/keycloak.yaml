@@ -1,0 +1,11 @@
+id: keycloak
+name: Keycloak
+domain: platform
+kind: Login service (SSO)
+summary: Handles logging in (single sign-on) for web apps, so each app doesn't manage passwords itself.
+owners: [platform]
+public: true
+links:
+  website: https://www.keycloak.org
+connects_to: []
+placeholder: true

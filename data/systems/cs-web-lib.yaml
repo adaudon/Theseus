@@ -1,0 +1,14 @@
+id: cs-web-lib
+name: cs-web-lib
+domain: controls
+kind: React library
+summary: React widgets for control-system screens in the browser – readbacks, setpoints, buttons wired to live PVs.
+owners: [controls]
+public: true
+links:
+  repo: https://github.com/DiamondLightSource/cs-web-lib
+connects_to:
+  - id: pvws
+    how: live PV values
+    direction: both
+placeholder: true

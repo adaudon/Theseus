@@ -1,0 +1,9 @@
+id: ispyb
+name: ISPyB
+domain: data
+kind: Database
+summary: Experiment metadata database – records sessions, samples, data collections and processing results.
+owners: [data-analysis]
+public: true
+connects_to: []
+placeholder: true

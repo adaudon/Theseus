@@ -1,0 +1,4 @@
+id: controls
+name: Controls group
+summary: Look after EPICS, IOCs and the control system infrastructure.
+placeholder: true

@@ -1,0 +1,13 @@
+# Kinds of people who use systems directly. Shown as 👤 boxes on the graphs.
+- id: visiting-users
+  name: Visiting users
+  summary: External scientists using the beamline during their beamtime.
+- id: beamline-scientists
+  name: Beamline scientists
+  summary: Diamond staff who run and support a beamline.
+- id: controls-engineers
+  name: Controls engineers
+  summary: Look after the hardware and EPICS layer.
+- id: developers
+  name: Developers
+  summary: Software engineers building on top of this.

@@ -1,0 +1,16 @@
+title: Theseus
+tagline: How Diamond's software systems fit together, and who to ask about them.
+
+# Link people can use to report wrong/missing info (e.g. a GitHub issue form or Teams channel)
+feedback_url: ""
+# Repository URL, used for "Edit this entry" links, e.g. https://github.com/<you>/theseus
+repo_url: ""
+
+default_review_months: 6
+
+about: |
+  Theseus is a map of Diamond's software: the big areas, the systems inside them, how they connect, and who looks after each one.
+
+  It doesn't replace existing documentation. Each system has a short summary and then links out to its real docs, wiki, repository and the people to talk to. The aim is to answer "what is this, what does it talk to, and where do I go next?" quickly, for anyone at Diamond.
+
+  Everything is generated from small YAML files kept in git, so it's easy to update and to review changes.

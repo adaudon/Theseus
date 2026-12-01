@@ -1,0 +1,16 @@
+id: daq
+name: Data Acquisition
+summary: Running experiments on the beamlines – scans, devices, data writing and the UIs scientists use.
+connects_to:
+  - id: controls
+    how: drives hardware
+  - id: data
+    how: writes data & metadata
+diagrams:
+  - title: GDA → new systems
+    type: capability-map
+    description: Which parts of GDA are being taken over by which new projects, grouped by the team that maintains them. Generated from the data – click a system to open it.
+  - title: How a scan flows
+    type: mermaid
+    file: scan-flow.mmd
+    description: Simplified sequence of what happens when a scan is run through Blueapi. Placeholder – needs checking.

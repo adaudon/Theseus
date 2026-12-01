@@ -1,0 +1,10 @@
+id: i24
+name: I24
+title: Microfocus MX / serial crystallography
+group: MX
+pv_prefix: BL24I
+status: Operational
+uses: [village-bluesky, blueapi, dodal, ophyd-async, gda, epics-iocs, pandablocks, ispyb, visit-storage]
+links:
+  website: https://www.diamond.ac.uk/Instruments/Mx/I24.html
+placeholder: true

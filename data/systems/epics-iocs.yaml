@@ -1,0 +1,15 @@
+id: epics-iocs
+name: EPICS IOCs
+domain: controls
+kind: Control system
+summary: The IOCs (input/output controllers) that expose beamline and accelerator hardware as EPICS process variables (PVs).
+owners: [controls]
+public: true
+links:
+  website: https://epics-controls.org
+description: |
+  An IOC is a small program that talks to hardware – a motor controller, a detector, a vacuum gauge – and publishes its settings and readings as process variables (PVs). Anything on the network can then read, write or watch those PVs by name using Channel Access or PV Access, which is how GDA, Ophyd async and Phoebus all control the beamlines.
+
+  PV names follow a convention that says where something is and what it is, roughly DOMAIN-TECHNICAL_AREA-COMPONENT-NUMBER:FIELD. For example BL03I-MO-SAMP-01:X would be beamline I03 (BL03I), motion (MO), the sample stage (SAMP-01), and its X position. Each beamline's page shows its PV prefix.
+connects_to: []
+placeholder: true

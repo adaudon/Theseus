@@ -1,0 +1,10 @@
+id: i04
+name: I04
+title: Macromolecular crystallography
+group: MX
+pv_prefix: BL04I
+status: Operational
+uses: [hyperion, village-bluesky, blueapi, dodal, ophyd-async, gda, epics-iocs, ispyb, zocalo, visit-storage]
+links:
+  website: https://www.diamond.ac.uk/Instruments/Mx/I04.html
+placeholder: true

@@ -1,0 +1,8 @@
+id: rabbitmq
+name: RabbitMQ
+domain: platform
+kind: Message broker
+summary: Carries scan documents and status events between services. Web UIs subscribe to it over STOMP websockets to get live updates.
+owners: [platform]
+connects_to: []
+placeholder: true

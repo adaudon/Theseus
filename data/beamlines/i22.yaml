@@ -1,0 +1,8 @@
+id: i22
+name: I22
+title: Small- and wide-angle X-ray scattering
+group: Soft condensed matter
+pv_prefix: BL22I
+status: Operational
+uses: [village-bluesky, blueapi, dodal, ophyd-async, nexus-writer, numtracker, atlas, epics-iocs, pandablocks, visit-storage]
+placeholder: true

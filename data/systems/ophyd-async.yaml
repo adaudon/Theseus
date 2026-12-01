@@ -1,0 +1,19 @@
+id: ophyd-async
+name: Ophyd async
+domain: daq
+kind: Python library
+summary: Asynchronous hardware abstraction – describes motors, detectors etc. as Python devices Bluesky can use.
+owners: [bluesky-collaboration]
+public: true
+links:
+  docs: https://blueskyproject.io/ophyd-async
+  repo: https://github.com/bluesky/ophyd-async
+connects_to:
+  - id: epics-iocs
+    how: Channel Access / PVA
+    direction: both
+  - id: pandablocks
+    how: PVA
+    direction: both
+provides: [devices]
+placeholder: true

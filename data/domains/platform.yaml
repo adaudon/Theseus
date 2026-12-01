@@ -1,0 +1,5 @@
+id: platform
+name: Platform & infrastructure
+summary: Shared services everything else runs on – Kubernetes, logins, messaging and code hosting.
+connects_to: []
+placeholder: true

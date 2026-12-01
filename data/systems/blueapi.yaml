@@ -1,0 +1,26 @@
+id: blueapi
+name: Blueapi
+domain: daq
+kind: Service (REST)
+summary: Runs Bluesky plans as a service – exposes a beamline's plans and devices over a REST API.
+description: |
+  Blueapi wraps a Bluesky RunEngine in a server, so UIs and scripts can list available plans and devices and start or stop them without running Python on the beamline themselves. Plans and devices are loaded from Python packages such as Dodal and the per-beamline "-bluesky" repositories.
+owners: [daq-core]
+public: true
+links:
+  docs: https://diamondlightsource.github.io/blueapi
+  repo: https://github.com/DiamondLightSource/blueapi
+connects_to:
+  - id: bluesky
+    how: runs plans with
+  - id: dodal
+    how: loads devices from
+  - id: numtracker
+    how: gets scan number & paths
+  - id: rabbitmq
+    how: publishes documents & status
+    direction: out
+provides: [scanning]
+last_reviewed: 2026-11-20   # example date to show the review badge
+review_every_months: 6
+placeholder: true

@@ -1,0 +1,11 @@
+id: pvws
+name: PV websockets (PVWS)
+domain: controls
+kind: Service
+summary: Bridges EPICS PVs to web browsers over websockets, so web UIs can show and set live hardware values.
+owners: [controls]
+connects_to:
+  - id: epics-iocs
+    how: reads/writes PVs
+    direction: both
+placeholder: true

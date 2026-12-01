@@ -1,0 +1,12 @@
+id: archiver
+name: Archiver Appliance
+domain: controls
+kind: Service
+summary: Records the history of EPICS PVs so past values can be looked up and plotted.
+owners: [controls]
+public: true
+connects_to:
+  - id: epics-iocs
+    how: archives PVs from
+tier: detail   # hidden in the simple view
+placeholder: true

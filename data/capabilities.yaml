@@ -1,0 +1,27 @@
+# What GDA provides today, grouped into server / client.
+# Systems list the capabilities they take over with `provides:`; the
+# "GDA → new systems" diagram is generated from this.
+- id: writers
+  name: Writers
+  group: Server
+- id: scanning
+  name: Scanning frameworks
+  group: Server
+- id: devices
+  name: Devices
+  group: Server
+- id: beamline-config
+  name: Beamline configuration
+  group: Server & client
+- id: technique-uis
+  name: Technique UIs
+  group: Client
+- id: beamline-uis
+  name: Beamline UIs
+  group: Client
+- id: plotting
+  name: Plotting system
+  group: Client
+- id: ui-toolkit
+  name: UI toolkit
+  group: Client

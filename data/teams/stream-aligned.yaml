@@ -1,0 +1,4 @@
+id: stream-aligned
+name: Stream-aligned teams
+summary: Teams aligned to groups of beamlines/techniques (e.g. MX) who build beamline-specific plans, devices and configuration.
+placeholder: true

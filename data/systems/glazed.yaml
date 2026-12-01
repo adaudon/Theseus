@@ -1,0 +1,13 @@
+id: glazed
+name: Glazed
+domain: daq
+kind: Service (GraphQL)
+summary: GraphQL layer in front of Tiled, making data easier to query from web UIs.
+owners: [daq-core]
+public: true
+links:
+  repo: https://github.com/DiamondLightSource/glazed
+connects_to:
+  - id: tiled
+    how: queries
+placeholder: true

@@ -1,0 +1,20 @@
+id: village-bluesky
+name: (village)-bluesky
+domain: daq
+kind: Python packages (one per area)
+summary: Beamline/technique-specific plans and logic, one repository per "village" of beamlines.
+description: |
+  Each group of beamlines keeps its own experiment plans and behaviour in a "<village>-bluesky" repository, built on Dodal devices and served by Blueapi. Instance names below are examples – replace with the real list.
+owners: [stream-aligned]
+public: true
+instances: [mx-bluesky, i22-bluesky, sm-bluesky, p99-bluesky]
+connects_to:
+  - id: bluesky
+    how: plans written for
+  - id: dodal
+    how: uses devices from
+  - id: blueapi
+    how: served by
+    direction: out
+provides: [beamline-config]
+placeholder: true

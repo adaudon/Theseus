@@ -1,0 +1,46 @@
+# Plain-English definitions. `see` links to a system page.
+- term: EPICS
+  definition: The open-source control system used across Diamond (and many other facilities). Hardware is exposed as named process variables (PVs) that software can read and write over the network.
+  see: epics-iocs
+- term: IOC
+  definition: Input/Output Controller – a program that talks to a piece of hardware (or several) and publishes its settings and readings as EPICS PVs.
+  see: epics-iocs
+- term: PV
+  definition: Process Variable – one named value in EPICS, such as a motor position or a detector's exposure time. Software reads, writes or monitors PVs by name.
+  example: BL03I-MO-SAMP-01:X
+- term: PV prefix
+  definition: The start of every PV name on a beamline, which tells you where it lives. Diamond beamline PVs start with BL + beamline number + letter, e.g. BL03I for I03.
+  example: BL03I
+- term: Channel Access (CA)
+  definition: The original network protocol for reading and writing EPICS PVs.
+- term: PV Access (PVA)
+  definition: The newer EPICS network protocol. Supports structured data such as whole images or tables, not just single numbers.
+- term: Plan
+  definition: In Bluesky, a Python description of an experiment or scan – what to move, what to measure and in what order. The RunEngine runs it.
+  see: bluesky
+- term: RunEngine
+  definition: The part of Bluesky that executes plans, talks to devices and emits documents.
+  see: bluesky
+- term: Device
+  definition: A Python object representing a piece of hardware (motor, detector, shutter…) that plans can use. At Diamond, beamline devices are defined in Dodal.
+  see: dodal
+- term: Document
+  definition: The records Bluesky emits while a scan runs (start, descriptor, event, stop). Other services listen to them to write files, plot and catalogue data.
+  see: rabbitmq
+- term: Village
+  definition: A group of related beamlines that share software and a "<village>-bluesky" repository, e.g. the MX beamlines.
+  see: village-bluesky
+- term: Fly scan
+  definition: A scan where hardware moves continuously and is triggered by hardware (often a PandA box), rather than stopping at each point. Much faster.
+  see: pandablocks
+- term: NeXus
+  definition: The standard HDF5-based file format for neutron, X-ray and muon data, used for most data Diamond writes.
+  see: nexus-writer
+- term: Visit
+  definition: One allocation of beamtime to a user group, with its own ID and data directory (e.g. cm12345-1).
+  see: visit-storage
+- term: GDA
+  definition: Generic Data Acquisition – Diamond's existing Java-based acquisition software, being gradually replaced by Bluesky-based services.
+  see: gda
+- term: Beamline
+  definition: An experimental station off the synchrotron ring, where the X-rays are used for a particular kind of science.

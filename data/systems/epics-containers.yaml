@@ -1,0 +1,16 @@
+id: epics-containers
+name: epics-containers
+domain: controls
+kind: Tooling
+summary: Framework for building and deploying IOCs as containers on Kubernetes.
+owners: [controls]
+public: true
+links:
+  docs: https://epics-containers.github.io
+  repo: https://github.com/epics-containers
+connects_to:
+  - id: epics-iocs
+    how: builds & deploys
+    direction: out
+tier: detail   # hidden in the simple view
+placeholder: true

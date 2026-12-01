@@ -1,0 +1,22 @@
+id: gda
+name: GDA
+domain: daq
+kind: Java application (legacy)
+summary: Generic Data Acquisition – Diamond's existing acquisition system, being gradually replaced by Bluesky-based services.
+description: |
+  GDA provides scanning, device access, data writing and the Eclipse-based client UI on most beamlines today. See the "GDA → new systems" tab on the Data Acquisition page for which new projects take over which parts.
+owners: [gda-team]
+links: {}
+connects_to:
+  - id: epics-iocs
+    how: Channel Access
+    direction: both
+  - id: visit-storage
+    how: writes data
+    direction: out
+  - id: ispyb
+    how: records metadata
+    direction: out
+audiences: [beamline-scientists, visiting-users]
+last_reviewed: 2025-01-10   # example date to show an overdue review
+placeholder: true

@@ -1,0 +1,9 @@
+id: p99
+name: P99
+title: Test rig
+group: Test & development
+summary: Test setup used for developing and trying out new acquisition software before it goes on a real beamline.
+pv_prefix: BL99P
+status: Development
+uses: [village-bluesky, blueapi, dodal, ophyd-async, epics-iocs, pandablocks]
+placeholder: true

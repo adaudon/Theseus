@@ -1,0 +1,6 @@
+id: bluesky-collaboration
+name: Bluesky collaboration
+summary: Multi-facility open-source collaboration (NSLS-II, Diamond and others) that develops the core Bluesky libraries.
+links:
+  website: https://blueskyproject.io
+  repo: https://github.com/bluesky

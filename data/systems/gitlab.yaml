@@ -1,0 +1,9 @@
+id: gitlab
+name: GitLab
+domain: platform
+kind: Code hosting
+summary: Diamond's internal Git hosting, for code and config that can't be public. Public code lives on GitHub.
+owners: [platform]
+tier: detail
+connects_to: []
+placeholder: true

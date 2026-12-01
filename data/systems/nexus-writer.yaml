@@ -1,0 +1,16 @@
+id: nexus-writer
+name: Nexus writer
+domain: daq
+kind: Service
+summary: Listens to scan documents and writes NeXus/HDF5 files describing each scan.
+owners: [daq-core]
+links: {}
+connects_to:
+  - id: rabbitmq
+    how: consumes documents
+  - id: visit-storage
+    how: writes NeXus files
+    direction: out
+provides: [writers]
+tier: detail   # hidden in the simple view
+placeholder: true

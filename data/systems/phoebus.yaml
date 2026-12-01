@@ -1,0 +1,13 @@
+id: phoebus
+name: Phoebus
+domain: controls
+kind: Desktop application
+summary: Control system screens (CS-Studio) for operating and diagnosing hardware.
+owners: [controls]
+public: true
+connects_to:
+  - id: epics-iocs
+    how: reads/writes PVs
+    direction: both
+audiences: [beamline-scientists, controls-engineers]
+placeholder: true

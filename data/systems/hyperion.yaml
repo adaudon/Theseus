@@ -1,0 +1,25 @@
+id: hyperion
+name: Hyperion
+domain: daq
+kind: Service
+summary: Automated macromolecular crystallography (MX) data collection built on Bluesky.
+owners: [stream-aligned]
+public: true
+links:
+  repo: https://github.com/DiamondLightSource/mx-bluesky
+connects_to:
+  - id: bluesky
+    how: runs plans with
+  - id: dodal
+    how: uses devices from
+  - id: ispyb
+    how: records collections in
+    direction: out
+  - id: zocalo
+    how: triggers processing
+    direction: out
+audiences: [beamline-scientists]
+scope:
+  level: beamline
+  beamlines: [i03, i04]
+placeholder: true

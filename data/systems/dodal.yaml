@@ -1,0 +1,15 @@
+id: dodal
+name: Dodal
+domain: daq
+kind: Python library
+summary: Device definitions for Diamond beamlines – which devices exist on each beamline and how to talk to them.
+owners: [stream-aligned]
+public: true
+links:
+  docs: https://diamondlightsource.github.io/dodal
+  repo: https://github.com/DiamondLightSource/dodal
+connects_to:
+  - id: ophyd-async
+    how: builds devices with
+provides: [devices, beamline-config]
+placeholder: true

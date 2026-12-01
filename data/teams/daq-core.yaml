@@ -1,0 +1,9 @@
+id: daq-core
+name: DAQ core
+summary: Diamond team building the shared data acquisition services used across beamlines.
+placeholder: true
+contacts:
+  - name: TBC
+    role: Add a team contact
+links:
+  repo: https://github.com/DiamondLightSource

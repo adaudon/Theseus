@@ -1,0 +1,4 @@
+id: gda-team
+name: GDA maintainers
+summary: Maintain GDA, the existing Java-based acquisition system, during the move to Bluesky.
+placeholder: true

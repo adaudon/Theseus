@@ -1,0 +1,8 @@
+id: visit-storage
+name: Visit data storage
+domain: data
+kind: Storage
+summary: Shared filesystem where each experiment visit's data is written and kept.
+owners: [data-analysis]
+connects_to: []
+placeholder: true

@@ -1,0 +1,14 @@
+id: tiled
+name: Tiled
+domain: daq
+kind: Service
+summary: Data access service – serves scientific data and metadata over HTTP in a uniform way.
+owners: [bluesky-collaboration]
+public: true
+links:
+  docs: https://blueskyproject.io/tiled
+  repo: https://github.com/bluesky/tiled
+connects_to:
+  - id: visit-storage
+    how: reads data files
+placeholder: true

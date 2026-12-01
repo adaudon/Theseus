@@ -1,0 +1,16 @@
+id: zocalo
+name: Zocalo
+domain: data
+kind: Processing framework
+summary: Runs automatic data processing pipelines when new data arrives.
+owners: [data-analysis]
+public: true
+links:
+  repo: https://github.com/DiamondLightSource/python-zocalo
+connects_to:
+  - id: visit-storage
+    how: reads data from
+  - id: ispyb
+    how: stores results in
+    direction: out
+placeholder: true

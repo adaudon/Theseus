@@ -1,0 +1,12 @@
+id: kubernetes
+name: Kubernetes
+domain: platform
+kind: Container platform
+summary: Runs Diamond's containerised services (web apps, APIs, IOCs) and keeps them up.
+owners: [platform]
+tier: detail
+public: true
+links:
+  website: https://kubernetes.io
+connects_to: []
+placeholder: true

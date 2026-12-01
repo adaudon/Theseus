@@ -1,0 +1,4 @@
+id: scireactui-maintainers
+name: SciReactUI maintainers
+summary: Maintain the shared React component library used by Diamond web UIs.
+placeholder: true

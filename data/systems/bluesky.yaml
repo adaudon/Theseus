@@ -1,0 +1,19 @@
+id: bluesky
+name: Bluesky
+domain: daq
+kind: Python library
+summary: Experiment orchestration library – runs "plans" (scans) and emits a stream of data documents.
+description: |
+  Bluesky's RunEngine executes plans – Python generators describing a scan – against hardware described with Ophyd. As it runs it emits a stream of documents (start, descriptor, event, stop) that other services consume to write files, plot and catalogue data.
+
+  It's developed by a multi-facility collaboration, so it's used at NSLS-II and other facilities as well as Diamond.
+owners: [bluesky-collaboration]
+public: true
+links:
+  docs: https://blueskyproject.io/bluesky
+  repo: https://github.com/bluesky/bluesky
+connects_to:
+  - id: ophyd-async
+    how: controls devices via
+provides: [scanning]
+placeholder: true

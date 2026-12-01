@@ -1,0 +1,30 @@
+id: sci-react-ui
+name: SciReactUI
+domain: daq
+kind: React component library
+summary: Shared React components and theme for Diamond's scientific web UIs.
+owners: [scireactui-maintainers]
+audiences: [developers]
+public: true
+links:
+  repo: https://github.com/DiamondLightSource/sci-react-ui
+connects_to: []
+stack:
+  - group: Core
+    items:
+      - name: React
+        what: Library for building the UI out of reusable components.
+        url: https://react.dev
+      - name: TypeScript
+        what: JavaScript with types, so mistakes are caught before running.
+        url: https://www.typescriptlang.org
+  - group: Styling
+    items:
+      - name: MUI
+        what: Ready-made React components that SciReactUI themes and extends.
+        url: https://mui.com
+      - name: Storybook
+        what: Browse and try out every component on its own.
+        url: https://storybook.js.org
+provides: [ui-toolkit]
+placeholder: true
